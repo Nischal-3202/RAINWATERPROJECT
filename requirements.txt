@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+lightgbm
+streamlit
+plotly
+folium
+streamlit-folium
+statsmodels
